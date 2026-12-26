@@ -12,6 +12,8 @@ I'm a software engineer at Microsoft, working on the Word team.
 
 I'm a former Microsoft MVP (C# and Visual FoxPro) and the author of two books on Visual FoxPro.
 
+[Connect with me on LinkedIn](https://www.linkedin.com/in/fabio-vazquez-3328664/)
+
 [Books](#books) [Articles](#articles) [Talks](#talks)
 {: .menu}
 
