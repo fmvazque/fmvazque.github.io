@@ -6,9 +6,11 @@ image:
   path: /share.png
   width: 1200
   height: 630
-  alt: Fabio Vazquez, Software Engineer, above a wall of blue and white tiles
+  alt: Fabio Vazquez, Software Engineer
 ---
 
-I’m a software engineer at Microsoft, working on the Word team. I’m a former Microsoft MVP (C# and Visual FoxPro) and the author of two books on Visual FoxPro.
+I’m a software engineer at Microsoft, working on the Word team.
+
+I’m a former Microsoft MVP (C# and Visual FoxPro) and the author of two books on Visual FoxPro.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/fabio-vazquez-3328664/)

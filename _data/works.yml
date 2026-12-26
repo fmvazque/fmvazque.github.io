@@ -1,4 +1,4 @@
-# Each entry becomes a tile on the wall and a row in its list. Newest first.
+# Each entry becomes a row in its section. Newest first.
 # url and year are optional; lang marks titles that are not in English.
 books:
   - title: "Visual FoxPro 8 para Desenvolvedores"
