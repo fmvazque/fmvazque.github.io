@@ -1,0 +1,124 @@
+# Each entry becomes a tile on the wall and a row in its list. Newest first.
+# url and year are optional; lang marks titles that are not in English.
+books:
+  - title: "Visual FoxPro 8 para Desenvolvedores"
+    venue: "Axcel Books, Brazil"
+    year: 2003
+    lang: pt
+    url: https://www.amazon.com.br/Visual-Foxpro-8-Para-Desenvolvedores/dp/8573231971
+    cover: /book_vfp8.jpg
+  - title: "Desenvolvendo Soluções XML com Visual FoxPro"
+    venue: "Axcel Books, Brazil"
+    year: 2002
+    lang: pt
+    url: https://www.amazon.com.br/Desenvolvendo-Solu%C3%A7%C3%B5es-Xml-Visual-Foxpro/dp/8573231777
+    cover: /book_desenvolvendo.jpg
+articles:
+  - title: "LINQ to SQL: When the Query Language Meets an OR Mapper"
+    venue: "LevelExtreme.Net Magazine"
+    year: 2007
+    url: https://web.archive.org/web/20150324090326/https://www.universalthread.com/ViewPageArticle.aspx?ID=185
+  - title: "The New Features of C# 3 and VB 9 Compilers"
+    venue: "LevelExtreme.Net Magazine"
+    year: 2007
+    url: https://web.archive.org/web/20110320085915/http://www.universalthread.com/ViewPageArticle.aspx?ID=162
+  - title: "Real World Transformations Using Linq to Xml (XLinq)"
+    venue: "LevelExtreme.Net Magazine"
+    year: 2006
+    url: https://web.archive.org/web/20150618204253/https://www.universalthread.com/ViewPageArticle.aspx?ID=93
+  - title: "MSBuild: Automating the Build Process of .NET Applications"
+    venue: "LevelExtreme.Net Magazine"
+    year: 2006
+    url: https://web.archive.org/web/20150619083839/https://www.universalthread.com/ViewPageArticle.aspx?ID=61
+  - title: "XPath sem Traumas"
+    venue: "MSDN Magazine Brasil, 16ª edição"
+    year: 2005
+    lang: pt
+  - title: "What’s New in Visual FoxPro 9 Beta"
+    venue: "Universal Thread Magazine, Vol. 4 No. 2"
+    year: 2004
+    url: https://web.archive.org/web/20150619084150/https://www.universalthread.com/ViewPageArticle.aspx?ID=343
+  - title: "As Novidades do VFP 8 pela Ótica dos Profissionais"
+    venue: "Developers’ CIO Magazine, Ano 7, Nº 82, <span class=\"nowrap\">ISSN 1413-9154</span>"
+    year: 2003
+    lang: pt
+  - title: "Presenting XML Content in .NET"
+    venue: "Universal Thread Magazine, Vol. 2 No. 11"
+    year: 2003
+  - title: "Introduzindo XML para Programadores VFP – Parte II"
+    venue: "Microsoft MSDN Brazil"
+    year: 2002
+    lang: pt
+  - title: "Introducing XML for VFP Developers – Part II"
+    venue: "UniversalThread Magazine, Vol. 1 No. 10"
+    year: 2002
+    url: https://web.archive.org/web/20150619084033/https://www.universalthread.com/ViewPageArticle.aspx?ID=741
+  - title: "XML para Raposas – Parte I"
+    venue: "Rapozine, Edição 11, Ano 01"
+    year: 2002
+    lang: pt
+  - title: "Coverage of PDC 2002 in Brazil"
+    venue: "UniversalThread Magazine, Vol. 2 No. 1"
+    year: 2002
+    url: https://web.archive.org/web/20150619084427/https://www.universalthread.com/ViewPageArticle.aspx?ID=715
+  - title: "An Introduction to Linq to XML"
+    venue: "UniversalThread Magazine"
+    url: https://web.archive.org/web/20150619084211/https://www.universalthread.com/ViewPageArticle.aspx?ID=68
+talks:
+  - title: "Improving Your Code"
+    venue: "TechEd Brazil 2011, São Paulo, with Cezar Guimaraes"
+    year: 2011
+  - title: "Build Automation with VS Team System"
+    venue: "TechEd Brazil 2009, São Paulo, with Eduardo Miranda"
+    year: 2009
+  - title: "Unit Testing – Patterns and Practices"
+    venue: "TechEd Brazil 2009, São Paulo, with Cezar Guimaraes"
+    year: 2009
+  - title: ".NET e SOA (Service Oriented Architecture)"
+    venue: "Universidade São Camilo, Cachoeiro do Itapemirim, ES"
+    year: 2006
+    lang: pt
+  - title: "Xlinq – XML antes e depois do Xlinq"
+    venue: "BIT2006, Evento Baboo de Tecnologia, São Paulo"
+    year: 2006
+    lang: pt
+  - title: "MSBuild: Automatizando o Processo de Construção de Aplicações .NET"
+    venue: "Microsoft Tech-Ed 2005, São Paulo"
+    year: 2005
+    lang: pt
+  - title: "Segurança de Código em .NET"
+    venue: "Universidade de Vila Velha, ES"
+    year: 2005
+    lang: pt
+  - title: "Plataforma .NET – Uma alternativa para o meio acadêmico"
+    venue: "Universidade de Caxias do Sul, RS"
+    year: 2004
+    lang: pt
+  - title: "O Que Está por vir no Visual FoxPro 9.0"
+    venue: "PDC 2004, Microsoft Professional Developers Conference, São Paulo"
+    year: 2004
+    lang: pt
+  - title: "Lançamento Oficial do Visual FoxPro 8 no Brasil"
+    venue: "Microsoft, São Paulo"
+    year: 2003
+    lang: pt
+  - title: "Seminário de Visual FoxPro"
+    venue: "Rio de Janeiro, RJ"
+    year: 2003
+    lang: pt
+  - title: "2º Encontro de Desenvolvedores VFP do Sul do Brasil"
+    venue: "Porto Alegre, RS"
+    year: 2003
+    lang: pt
+  - title: "1º Encontro de Desenvolvedores VFP de São Paulo"
+    venue: "São Paulo, SP"
+    year: 2002
+    lang: pt
+  - title: "1º Encontro de Desenvolvedores VFP de Minas Gerais"
+    venue: "Belo Horizonte, MG"
+    year: 2002
+    lang: pt
+  - title: "1º Encontro de Desenvolvedores VFP do Sul do Brasil"
+    venue: "Porto Alegre, RS"
+    year: 2002
+    lang: pt

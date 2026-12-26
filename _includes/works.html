@@ -1,0 +1,10 @@
+{%- comment -%} The list for one section. kind: article or talk. items: entries from _data/works.yml. {%- endcomment -%}
+<ol class="works">
+{%- for work in include.items %}
+<li id="{{ include.kind }}-{{ forloop.rindex }}">
+<span class="title"{% if work.lang %} lang="{{ work.lang }}"{% endif %}>{% if work.url %}<a href="{{ work.url }}">{{ work.title }}</a>{% else %}{{ work.title }}{% endif %}</span>
+<span class="year">{{ work.year | default: "Undated" }}</span>
+<span class="venue">{{ work.venue }}</span>
+</li>
+{%- endfor %}
+</ol>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/style.css?v={{ site.github.build_revision | default: site.time | date: '%s' }}">
+</head>
+<body>
+{%- assign books = site.data.works.books -%}
+{%- assign articles = site.data.works.articles -%}
+{%- assign talks = site.data.works.talks -%}
+{%- assign total = books.size | plus: articles.size | plus: talks.size %}
+<header class="intro">
+<h1>{{ page.title }}</h1>
+<div>{{ content }}</div>
+</header>
+
+{% comment %}
+The wall takes one tile per work, oldest first, alternating articles and talks
+with a book now and then. Plain tiles fill the last row if it is not full.
+{% endcomment -%}
+{%- assign b = books.size -%}{%- assign a = articles.size -%}{%- assign t = talks.size -%}
+{%- assign last = total | minus: 1 -%}
+<nav class="wall" aria-label="All works">
+{%- for i in (0..last) -%}
+{%- assign column = i | modulo: 10 -%}{%- assign row = i | divided_by: 10 -%}
+{%- assign odd = i | plus: row | modulo: 2 -%}{%- assign third = column | plus: row | modulo: 3 -%}
+{%- assign slot = i | modulo: 17 -%}
+{%- assign kind = "talk" -%}
+{%- if slot == 6 and b > 0 -%}{%- assign kind = "book" -%}
+{%- elsif odd == 1 and a > 0 -%}{%- assign kind = "article" -%}
+{%- elsif t == 0 and a > 0 -%}{%- assign kind = "article" -%}
+{%- elsif t == 0 -%}{%- assign kind = "book" -%}{%- endif -%}
+{%- case kind -%}
+{%- when "book" -%}{%- assign b = b | minus: 1 -%}{%- assign work = books[b] -%}{%- assign n = books.size | minus: b -%}
+{%- when "article" -%}{%- assign a = a | minus: 1 -%}{%- assign work = articles[a] -%}{%- assign n = articles.size | minus: a -%}
+{%- else -%}{%- assign t = t | minus: 1 -%}{%- assign work = talks[t] -%}{%- assign n = talks.size | minus: t -%}
+{%- endcase -%}
+{%- assign turn = i | times: 3 | plus: row | modulo: 4 | times: 90 -%}
+{%- assign invert = false -%}{%- if third == 0 -%}{%- assign invert = true -%}{%- endif %}
+<a href="#{{ kind }}-{{ n }}" title="{{ work.title | escape }}" aria-label="{{ work.title | escape }}"><span style="transform:rotate({{ turn }}deg)">{% include tile.html kind=kind invert=invert %}</span></a>
+{%- endfor -%}
+{%- assign used = total | modulo: 10 -%}
+{%- if used > 0 -%}{%- for i in (used..9) %}
+<span>{% include tile.html kind="plain" %}</span>
+{%- endfor -%}{%- endif %}
+</nav>
+<div class="bar">
+<p>{{ total }} tiles, one for each book, article and talk.</p>
+<p class="jump"><a href="#books">Books</a> <a href="#articles">Articles</a> <a href="#talks">Talks</a></p>
+<button type="button" id="rearrange" hidden>Rearrange the tiles</button>
+</div>
+
+<main>
+<section id="books">
+<h2>{% include tile.html kind="book" %}Books</h2>
+<ol class="works">
+{%- for book in books %}
+<li id="book-{{ forloop.rindex }}" class="book">
+<img src="{{ book.cover }}" alt="Cover of {{ book.title | escape }}" width="150" height="200">
+<span class="title"{% if book.lang %} lang="{{ book.lang }}"{% endif %}><a href="{{ book.url }}">{{ book.title }}</a></span>
+<span class="venue">{{ book.venue }}, {{ book.year }}</span>
+</li>
+{%- endfor %}
+</ol>
+</section>
+<section id="articles">
+<h2>{% include tile.html kind="article" %}Articles</h2>
+{% include works.html kind="article" items=articles %}
+</section>
+<section id="talks">
+<h2>{% include tile.html kind="talk" %}Talks</h2>
+{% include works.html kind="talk" items=talks %}
+</section>
+</main>
+<script src="/assets/js/tiles.js" defer></script>
+</body>
+</html>
