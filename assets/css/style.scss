@@ -40,7 +40,9 @@ a {
 a:hover { text-decoration-color: currentColor; }
 a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 
-/* Side column: name, intro and menu */
+/* Side column: portrait, name, intro and menu */
+
+.portrait { display: block; margin: 0 0 24px; }
 
 h1 {
   margin: 0 0 22px;
@@ -79,12 +81,13 @@ h2 {
 .venue { margin-top: 2px; color: var(--grey); font-size: 16px; line-height: 1.45; text-wrap: pretty; }
 
 /* The side column stays in view, unless the window is too short to show all of it. */
-@media (min-width: 861px) and (min-height: 600px) {
+@media (min-width: 861px) and (min-height: 760px) {
   header { position: sticky; top: var(--top); }
 }
 
 @media (max-width: 860px) {
   body { grid-template-columns: minmax(0, 1fr); }
+  .portrait { width: 144px; height: 144px; margin-bottom: 20px; }
   nav { flex-direction: row; gap: 26px; margin-top: 14px; }
 }
 
