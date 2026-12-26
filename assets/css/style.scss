@@ -1,35 +1,96 @@
 ---
 ---
 
-@import "{{ site.theme }}";
-
-#main_content a {
-  color: #0b5fa5;
-  text-decoration: underline;
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("/assets/fonts/instrument-sans-latin.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
 }
 
-#main_content .menu a {
-  display: inline-block;
-  margin-right: 20px;
-  padding: 6px 0;
+:root {
+  --ink: #111;
+  --grey: #666;
+  --top: clamp(32px, 6vw, 80px);
 }
 
-.books {
-  padding-left: 0;
-  list-style: none;
+* { box-sizing: border-box; min-width: 0; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  display: grid;
+  grid-template-columns: 330px minmax(0, 1fr);
+  gap: clamp(48px, 9vw, 128px);
+  align-items: start;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: var(--top) clamp(20px, 5vw, 56px);
+  background: #fff;
+  color: var(--ink);
+  font: 17px/1.5 "Instrument Sans", Arial, sans-serif;
 }
 
-.books li {
-  min-height: 160px;
-  margin-bottom: 20px;
+a {
+  color: inherit;
+  text-decoration: underline 1px #999;
+  text-underline-offset: .22em;
 }
 
-.books img {
-  float: left;
-  width: 120px;
-  height: 160px;
-  margin: 0 20px 0 0;
-  padding: 0;
-  border: 0;
-  object-fit: cover;
+a:hover { text-decoration-color: currentColor; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
+/* Side column: name, intro and menu */
+
+h1 {
+  margin: 0 0 22px;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -.025em;
+}
+
+header p { margin: 0 0 12px; text-wrap: pretty; }
+header p + p { color: var(--grey); }
+header p a { display: inline-block; padding: 10px 0; color: var(--ink); font-weight: 500; }
+
+nav { display: flex; flex-direction: column; align-items: flex-start; margin-top: 34px; }
+nav a { padding: 10px 0; font-weight: 500; text-decoration-color: transparent; }
+
+/* Works: year, then title and venue */
+
+main { display: grid; gap: clamp(56px, 7vw, 88px); }
+
+section { scroll-margin-top: var(--top); }
+
+h2 {
+  margin: 0 0 26px;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -.01em;
+}
+
+.works { display: grid; gap: 22px; margin: 0; padding: 0; list-style: none; }
+.works li { display: flex; gap: 20px; }
+.works img { flex: none; object-fit: cover; filter: grayscale(1); }
+.year { flex: none; width: 78px; color: var(--grey); font-variant-numeric: tabular-nums; }
+.title { font-weight: 500; line-height: 1.4; text-wrap: pretty; }
+.venue { margin-top: 2px; color: var(--grey); font-size: 16px; line-height: 1.45; text-wrap: pretty; }
+
+/* The side column stays in view, unless the window is too short to show all of it. */
+@media (min-width: 861px) and (min-height: 600px) {
+  header { position: sticky; top: var(--top); }
+}
+
+@media (max-width: 860px) {
+  body { grid-template-columns: minmax(0, 1fr); }
+  nav { flex-direction: row; gap: 26px; margin-top: 14px; }
+}
+
+@media (max-width: 360px) {
+  .works li { gap: 12px; }
+  .works img { width: 60px; height: 80px; }
+  .year { width: 62px; }
+  .title { font-size: 16px; overflow-wrap: break-word; }
 }
