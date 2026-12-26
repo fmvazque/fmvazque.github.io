@@ -1,12 +1,16 @@
 ---
 title: Fabio Vazquez
-description: Fabio Vazquez is a software engineer and the author of two books on Visual FoxPro, with articles and talks on .NET, XML and build automation.
+description: Fabio Vazquez is a software engineer at Microsoft on the Word team, a former Microsoft MVP and the author of two books on Visual FoxPro.
 image:
   path: /share.png
   width: 1200
   height: 630
   alt: Fabio Vazquez, Software Engineer
 ---
+
+I'm a software engineer at Microsoft, working on the Word team.
+
+I'm a former Microsoft MVP (C# and Visual FoxPro) and the author of two books on Visual FoxPro.
 
 [Books](#books) [Articles](#articles) [Talks](#talks)
 {: .menu}
@@ -63,7 +67,6 @@ image:
 
 - **[Coverage of PDC 2002 in Brazil](https://web.archive.org/web/20150619084427/https://www.universalthread.com/ViewPageArticle.aspx?ID=715)** (2002)
   - UniversalThread Magazine. Vol. 2 No. 1
-
 
 ### Talks
 
