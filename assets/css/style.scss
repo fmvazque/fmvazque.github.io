@@ -75,8 +75,11 @@ h2 {
 
 .works { display: grid; gap: 22px; margin: 0; padding: 0; list-style: none; }
 .works li { display: flex; gap: 20px; }
-.works img { flex: none; object-fit: cover; filter: grayscale(1); }
+.cover { flex: none; object-fit: cover; filter: grayscale(1); }
 .year { flex: none; width: 78px; color: var(--grey); font-variant-numeric: tabular-nums; }
+.undated { font-size: 14px; line-height: 24px; }
+/* Sits between the year and the title without moving the title. */
+.flag { flex: none; margin: 6px -10px 0 -28px; }
 .title { font-weight: 500; line-height: 1.4; text-wrap: pretty; }
 .venue { margin-top: 2px; color: var(--grey); font-size: 16px; line-height: 1.45; text-wrap: pretty; }
 
@@ -93,7 +96,8 @@ h2 {
 
 @media (max-width: 360px) {
   .works li { gap: 12px; }
-  .works img { width: 60px; height: 80px; }
+  .cover { width: 60px; height: 80px; }
   .year { width: 62px; }
+  .flag { margin: 6px -4px 0 -6px; }
   .title { font-size: 16px; overflow-wrap: break-word; }
 }

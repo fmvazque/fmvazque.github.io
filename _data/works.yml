@@ -1,5 +1,5 @@
 # Each entry becomes a row in its section. Newest first.
-# url and year are optional; lang marks titles that are not in English.
+# url and year are optional; lang: pt marks works in Portuguese; the rest are in English.
 books:
   - title: "Visual FoxPro 8 para Desenvolvedores"
     venue: "Axcel Books, Brazil"
