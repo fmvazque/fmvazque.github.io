@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Fabio Vazquez
-description: Fabio Vazquez is a software engineer at Microsoft on the Word team, a former Microsoft MVP and the author of two books on Visual FoxPro.
+description: Fabio Vazquez is a software engineer on the Word Copilot team at Microsoft, helping people write with AI. Fabio is a former Microsoft MVP and the author of two books on Visual FoxPro.
 image:
   path: /share.png
   width: 1200
@@ -9,7 +9,7 @@ image:
   alt: Fabio Vazquez, Software Engineer
 ---
 
-I’m a software engineer at Microsoft, working on the Word team.
+I’m a software engineer on the Word Copilot team at Microsoft, helping people write with AI.
 
 I’m a former Microsoft MVP (C# and Visual FoxPro) and the author of two books on Visual FoxPro.
 
