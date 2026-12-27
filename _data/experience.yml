@@ -4,7 +4,7 @@ roles:
   - title: "Principal Software Engineer"
     venue: "Microsoft, Word Copilot"
   - title: "Senior Software Engineer"
-    venue: "Microsoft, Office Online. Collaboration features in Word, such as @mentions, and integration with third-party document hosts."
+    venue: "Microsoft, Office Online. Reliability and network stack improvements for Word Online, collaboration features such as @mentions, and integration with third-party document hosts."
   - title: "Software Engineer II, then Senior Software Engineer"
     venue: "Microsoft, Dynamics AX. Technical lead for the Brazilian Fiscal Books feature."
   - title: "Co-founder and Development Manager"
