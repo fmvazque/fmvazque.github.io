@@ -23,11 +23,10 @@
 <main>
 <section id="experience">
 <h2>Experience</h2>
-{% include works.html items=site.data.experience.roles %}
-<h3>Awards</h3>
-{% include works.html items=site.data.experience.awards %}
+{% include works.html items=site.data.experience.roles undated=true %}
+<p class="recognition">{{ site.data.experience.recognition }}</p>
 <h3>Education</h3>
-{% include works.html items=site.data.experience.education %}
+{% include works.html items=site.data.experience.education undated=true %}
 </section>
 <section id="books">
 <h2>Books</h2>

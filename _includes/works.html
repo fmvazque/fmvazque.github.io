@@ -1,8 +1,10 @@
-{%- comment -%} The list for one section. items: entries from _data/works.yml or _data/experience.yml. flags: shows the language of each work. {%- endcomment -%}
+{%- comment -%} The list for one section. items: entries from _data/works.yml or _data/experience.yml. flags: shows the language of each work. undated: leaves out the year column. {%- endcomment -%}
 <ul class="works">
 {%- for work in include.items %}
 <li>
+{%- unless include.undated %}
 <span class="year{% unless work.year %} undated{% endunless %}">{{ work.year | default: "Undated" }}</span>
+{%- endunless %}
 {%- if include.flags %}
 {%- if work.lang == "pt" %}
 <img class="flag" src="/assets/flags/br.svg" alt="In Portuguese" title="In Portuguese" width="18" height="12">
