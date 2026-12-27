@@ -18,6 +18,13 @@
 <div>
 <div class="title"{% if work.lang %} lang="{{ work.lang }}"{% endif %}>{% if work.url %}<a href="{{ work.url }}">{{ work.title }}</a>{% else %}{{ work.title }}{% endif %}</div>
 <div class="venue">{{ work.venue }}</div>
+{%- if work.points %}
+<ul class="points">
+{%- for point in work.points %}
+<li>{{ point }}</li>
+{%- endfor %}
+</ul>
+{%- endif %}
 </div>
 </li>
 {%- endfor %}
