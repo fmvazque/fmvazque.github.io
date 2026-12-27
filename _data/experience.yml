@@ -1,0 +1,17 @@
+# Shown in the Experience section, without dates. Roles: newest first.
+# title is the role or degree; venue is where, and what it was about.
+roles:
+  - title: "Principal Software Engineer"
+    venue: "Microsoft, Word Copilot. Dev lead for Word tools for AI agents. Also led work on reliability, data loss reduction and the network stack in Word Online."
+  - title: "Senior Software Engineer"
+    venue: "Microsoft, Office Online. Worked on @mentions, tracked changes, collaboration and merge. Integrated Office with third-party document hosts."
+  - title: "Software Engineer II, then Senior Software Engineer"
+    venue: "Microsoft, Dynamics AX. Technical lead for the Brazilian Fiscal Books feature."
+  - title: "Co-founder and Development Manager"
+    venue: "Phidelis Tecnologia, Brazil. An ERP system for schools."
+  - title: "Co-founder and Development Lead"
+    venue: "Serviplan, Brazil. Budgeting and planning software."
+recognition: "Along the way, my work has earned several Microsoft awards and hackathon wins."
+education:
+  - title: "Bachelor’s Degree, Computer Science"
+    venue: "Universidade de Caxias do Sul, Brazil"
