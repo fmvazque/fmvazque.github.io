@@ -5,6 +5,7 @@ roles:
   - title: "Principal Software Engineer"
     venue: "Microsoft, Word Copilot"
     points:
+      - "Dev lead for a cloud-based Word client, used by several Microsoft AI agents"
       - "Dev lead for reliability, data loss reduction and the network stack in Word Online"
   - title: "Senior Software Engineer"
     venue: "Microsoft, Office Online. Worked on features such as @mentions, tracked changes, collaboration and merge, and integration with third-party document hosts."
