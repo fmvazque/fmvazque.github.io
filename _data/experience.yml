@@ -1,0 +1,38 @@
+# Each entry becomes a row in the Experience section. Newest first.
+# title is the role, award or degree; venue is where, and what it was about.
+roles:
+  - title: "Principal Software Engineer"
+    venue: "Microsoft, Word"
+    year: "2019–now"
+  - title: "Senior Software Engineer"
+    venue: "Microsoft, Office Online. Collaboration features in Word, such as @mentions, and integration with third-party document hosts."
+    year: "2014–2019"
+  - title: "Software Engineer II, then Senior Software Engineer"
+    venue: "Microsoft, Dynamics AX. Technical lead for the Brazilian Fiscal Books feature."
+    year: "2008–2014"
+  - title: "Co-founder and Development Manager"
+    venue: "Phidelis Tecnologia, Brazil. An ERP system for schools."
+    year: "2005–2008"
+  - title: "Co-founder and Development Lead"
+    venue: "Serviplan, Brazil. Budgeting and planning software."
+    year: "2000–2004"
+awards:
+  - title: "Winner, Microsoft Word Team Hackathon"
+    venue: "Also voted Best Demonstration of an Idea"
+    year: 2020
+  - title: "Winner, Office Online Hackathon"
+    venue: "Microsoft"
+    year: 2015
+  - title: "Latam Team Collaboration Award"
+    venue: "Microsoft Dynamics AX"
+    year: 2011
+  - title: "Gold Star Award"
+    venue: "Microsoft"
+    year: 2009
+  - title: "Microsoft Most Valuable Professional (MVP)"
+    venue: "Visual FoxPro, 2004–2006. C#, 2006–2008."
+    year: "2004–2008"
+education:
+  - title: "Bachelor’s Degree, Computer Science"
+    venue: "Universidade de Caxias do Sul, Brazil"
+    year: 1999
