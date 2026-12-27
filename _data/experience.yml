@@ -2,7 +2,7 @@
 # title is the role or degree; venue is where, and what it was about.
 roles:
   - title: "Principal Software Engineer"
-    venue: "Microsoft, Word"
+    venue: "Microsoft, Word Copilot"
   - title: "Senior Software Engineer"
     venue: "Microsoft, Office Online. Collaboration features in Word, such as @mentions, and integration with third-party document hosts."
   - title: "Software Engineer II, then Senior Software Engineer"
