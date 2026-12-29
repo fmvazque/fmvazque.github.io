@@ -4,11 +4,30 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% seo %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "{{ site.url }}/",
+  "mainEntity": {
+    "@type": "Person",
+    "name": {{ page.title | jsonify }},
+    "url": "{{ site.url }}/",
+    "jobTitle": {{ site.description | jsonify }},
+    "description": {{ page.description | jsonify }},
+    "image": "{{ site.url }}{{ page.image.path }}",
+    "sameAs": [
+      "https://www.linkedin.com/in/fabio-vazquez-3328664/"
+    ]
+  }
+}
+</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/style.css?v={{ site.github.build_revision | default: site.time | date: '%s' }}">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header>
 <img class="portrait" src="/assets/portrait.webp" alt="Portrait of {{ page.title | escape }}" width="200" height="200">
 <h1>{{ page.title }}</h1>
@@ -20,7 +39,7 @@
 <a href="#talks">Talks</a>
 </nav>
 </header>
-<main>
+<main id="main">
 <section id="experience">
 <h2>Experience</h2>
 {% include works.html items=site.data.experience.roles undated=true %}
