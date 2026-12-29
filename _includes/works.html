@@ -7,16 +7,16 @@
 {%- endunless %}
 {%- if include.flags %}
 {%- if work.lang == "pt" %}
-<img class="flag" src="/assets/flags/br.svg" alt="In Portuguese" title="In Portuguese" width="18" height="12">
+<img class="flag" src="/assets/flags/br.svg" alt="" aria-hidden="true" title="In Portuguese" width="18" height="12">
 {%- else %}
-<img class="flag" src="/assets/flags/us.svg" alt="In English" title="In English" width="18" height="12">
+<img class="flag" src="/assets/flags/us.svg" alt="" aria-hidden="true" title="In English" width="18" height="12">
 {%- endif %}
 {%- endif %}
 {%- if work.cover %}
 <img class="cover" src="{{ work.cover }}" alt="Cover of {{ work.title | escape }}" width="84" height="112">
 {%- endif %}
-<div>
-<div class="title"{% if work.lang %} lang="{{ work.lang }}"{% endif %}>{% if work.url %}<a href="{{ work.url }}">{{ work.title }}</a>{% else %}{{ work.title }}{% endif %}</div>
+<div{% if work.lang %} lang="{{ work.lang }}"{% endif %}>
+<div class="title">{% if work.url %}<a href="{{ work.url }}">{{ work.title }}</a>{% else %}{{ work.title }}{% endif %}</div>
 <div class="venue">{{ work.venue }}</div>
 </div>
 </li>

@@ -2,4 +2,4 @@ title: Fabio Vazquez
 description: Software Engineer
 url: https://fabiovazquez.com
 exclude: [README.md, AGENTS.md, CLAUDE.md]
-plugins: [jekyll-seo-tag]
+plugins: [jekyll-seo-tag, jekyll-sitemap]
